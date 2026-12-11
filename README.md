@@ -2,7 +2,7 @@
   <img src="assets/icon.png" alt="2.5D 视差滚动网站生成器" width="108" height="108" />
 </p>
 
-<h1 align="center">2.5D 视差滚动网站生成器 (parallax-site-builder)</h1>
+<h1 align="center">2.5D 视差滚动网站生成器 (seedream-parallax)</h1>
 
 <p align="center">
   基于原生 RGBA 透明通道生图模型 + Playwright 像素级对比度质检的 Agent Skill<br/>
@@ -38,7 +38,7 @@
 
 ### 方式二：通过 CLI 安装（支持 Claude Code / Codex / OpenClaw 等）
 ```bash
-npx skills add Lyn-zzj/parallax-site-builder
+npx skills add Lyn-zzj/seedream-parallax
 ```
 
 ### 方式三：手动导入到 WorkBuddy
@@ -80,7 +80,7 @@ npx skills add Lyn-zzj/parallax-site-builder
 ## 目录结构
 
 ```text
-parallax-site-builder/
+seedream-parallax/
 ├── SKILL.md                          # 核心执行规范（Step 0 ~ Step 6 端到端 SOP）
 ├── README.md                         # 说明文档
 ├── LICENSE                           # Apache-2.0 开源协议
