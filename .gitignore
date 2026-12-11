@@ -1,0 +1,9 @@
+node_modules/
+package-lock.json
+.env
+.env.*
+ark-key.txt
+key.txt
+work/
+qa-captures/
+.DS_Store

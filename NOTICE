@@ -1,0 +1,19 @@
+Seedream 5.5 2.5D Parallax Skill (seedream-parallax)
+
+This project is a derivative work adapted from Google's open-source DemoLab
+`nano-banana-parallax` skill (https://github.com/google-gemini/demolab),
+originally licensed under the Apache License, Version 2.0:
+  Copyright 2026 Google LLC
+
+Major modifications in this derivative work:
+- Replaced the `@google/genai` image generation backend in `scripts/layer_pipeline.mjs`
+  with Volcengine Ark `doubao-seedream-5-5-261028` native RGBA PNG API calls,
+  automatic local `.env` discovery, watermark suppression, and 2K 16:9 defaults.
+- Added Seedream 5.5-specific prompt guardrails (baked-text prevention and
+  dense-foliage sky-halo prevention) in `SKILL.md` and `references/prompt-recipes.md`.
+- Added `references/frontend-architecture.md` for reliable end-to-end execution in
+  WorkBuddy and domestic AI coding agents.
+- Retained `scripts/qa_capture.mjs` and the local `sharp` / WCAG pixel-contrast
+  utilities under their original Apache-2.0 license, with added `--site-dir`
+  ephemeral-port static server, `--expect-title` port-collision guard, and
+  `preview` downscaled checkerboard inspection helper.

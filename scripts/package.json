@@ -1,0 +1,15 @@
+{
+  "name": "seedream-parallax-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "description": "Volcengine Seedream 5.5 2K/4K multi-plane RGBA asset pipeline and Playwright QA runner for 2.5D scroll storytelling sites.",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "playwright": "^1.52.0",
+    "sharp": "^0.35.6"
+  }
+}
